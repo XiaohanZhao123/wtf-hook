@@ -24,7 +24,7 @@ At some point, I realized that my entire contribution to this process could be e
 0 * * * *
 ```
 
-So I automated it.
+So I [automated it](INSTALL.md).
 
 Once an hour, the following message gets injected into the agent's context.
 
